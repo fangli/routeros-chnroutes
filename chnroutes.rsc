@@ -3111,7 +3111,7 @@ add address=103.241.172.0/23 list=chnroutes
 add address=103.241.184.0/21 list=chnroutes
 add address=103.241.220.0/22 list=chnroutes
 add address=103.242.64.0/22 list=chnroutes
-add address=103.242.128.0/24 list=chnroutes
+add address=103.242.128.0/23 list=chnroutes
 add address=103.242.131.0/24 list=chnroutes
 add address=103.242.160.0/22 list=chnroutes
 add address=103.242.168.0/21 list=chnroutes
@@ -5087,6 +5087,7 @@ add address=156.107.170.0/24 list=chnroutes
 add address=156.107.179.0/24 list=chnroutes
 add address=156.107.181.0/24 list=chnroutes
 add address=156.154.62.0/23 list=chnroutes
+add address=156.224.128.0/19 list=chnroutes
 add address=156.232.9.0/24 list=chnroutes
 add address=156.232.10.0/23 list=chnroutes
 add address=157.0.0.0/16 list=chnroutes
@@ -5203,6 +5204,7 @@ add address=161.248.42.0/23 list=chnroutes
 add address=161.248.84.0/23 list=chnroutes
 add address=161.248.92.0/23 list=chnroutes
 add address=161.248.136.0/24 list=chnroutes
+add address=162.4.168.0/24 list=chnroutes
 add address=162.14.0.0/16 list=chnroutes
 add address=162.62.240.0/23 list=chnroutes
 add address=162.62.242.0/24 list=chnroutes
@@ -5210,6 +5212,7 @@ add address=162.105.0.0/16 list=chnroutes
 add address=163.0.0.0/16 list=chnroutes
 add address=163.47.4.0/22 list=chnroutes
 add address=163.52.28.0/23 list=chnroutes
+add address=163.52.246.0/23 list=chnroutes
 add address=163.53.0.0/20 list=chnroutes
 add address=163.53.36.0/22 list=chnroutes
 add address=163.53.40.0/22 list=chnroutes
@@ -5892,7 +5895,7 @@ add address=202.174.64.0/20 list=chnroutes
 add address=202.174.124.0/22 list=chnroutes
 add address=202.176.224.0/19 list=chnroutes
 add address=202.179.160.0/20 list=chnroutes
-add address=202.179.240.0/21 list=chnroutes
+add address=202.179.240.0/20 list=chnroutes
 add address=202.180.128.0/19 list=chnroutes
 add address=202.180.208.0/21 list=chnroutes
 add address=202.181.8.0/22 list=chnroutes
@@ -7886,7 +7889,6 @@ add address=2402:32e0::/32 list=chnroutes
 add address=2402:3320::/32 list=chnroutes
 add address=2402:33a0::/32 list=chnroutes
 add address=2402:33c0::/32 list=chnroutes
-add address=2402:33e0::/32 list=chnroutes
 add address=2402:34e0::/32 list=chnroutes
 add address=2402:36e0::/32 list=chnroutes
 add address=2402:39c0::/32 list=chnroutes
