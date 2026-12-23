@@ -1334,6 +1334,7 @@ add address=101.251.128.0/17 list=chnroutes
 add address=101.252.0.0/15 list=chnroutes
 add address=101.254.0.0/16 list=chnroutes
 add address=102.141.200.0/24 list=chnroutes
+add address=102.220.89.0/24 list=chnroutes
 add address=102.220.90.0/24 list=chnroutes
 add address=103.1.8.0/22 list=chnroutes
 add address=103.1.20.0/22 list=chnroutes
@@ -4909,6 +4910,12 @@ add address=134.75.107.14/31 list=chnroutes
 add address=134.175.0.0/16 list=chnroutes
 add address=137.59.59.0/24 list=chnroutes
 add address=137.59.88.0/22 list=chnroutes
+add address=138.113.30.0/24 list=chnroutes
+add address=138.113.40.0/24 list=chnroutes
+add address=138.113.59.0/24 list=chnroutes
+add address=138.113.94.0/24 list=chnroutes
+add address=138.113.96.0/22 list=chnroutes
+add address=138.113.127.0/24 list=chnroutes
 add address=138.252.72.0/23 list=chnroutes
 add address=139.5.56.0/21 list=chnroutes
 add address=139.5.80.0/22 list=chnroutes
@@ -5129,6 +5136,7 @@ add address=157.133.186.0/23 list=chnroutes
 add address=157.133.192.0/21 list=chnroutes
 add address=157.148.0.0/16 list=chnroutes
 add address=157.156.0.0/16 list=chnroutes
+add address=157.185.138.0/24 list=chnroutes
 add address=157.255.0.0/16 list=chnroutes
 add address=158.26.192.0/24 list=chnroutes
 add address=158.26.194.0/24 list=chnroutes
@@ -7211,7 +7219,6 @@ add address=2001:df0:423::/48 list=chnroutes
 add address=2001:df0:9c0::/48 list=chnroutes
 add address=2001:df0:1bc0::/48 list=chnroutes
 add address=2001:df0:25c0::/48 list=chnroutes
-add address=2001:df0:2e00::/48 list=chnroutes
 add address=2001:df0:2e80::/48 list=chnroutes
 add address=2001:df0:59c0::/48 list=chnroutes
 add address=2001:df0:85c0::/48 list=chnroutes
@@ -7309,7 +7316,6 @@ add address=2400:3140::/32 list=chnroutes
 add address=2400:3160::/32 list=chnroutes
 add address=2400:31c0::/32 list=chnroutes
 add address=2400:3200::/32 list=chnroutes
-add address=2400:3280::/32 list=chnroutes
 add address=2400:32c0::/32 list=chnroutes
 add address=2400:3340::/32 list=chnroutes
 add address=2400:33c0::/32 list=chnroutes
@@ -7724,7 +7730,6 @@ add address=2401:9e40::/32 list=chnroutes
 add address=2401:9f80::/32 list=chnroutes
 add address=2401:9fa0::/32 list=chnroutes
 add address=2401:a140::/32 list=chnroutes
-add address=2401:a180::/32 list=chnroutes
 add address=2401:a2e0::/32 list=chnroutes
 add address=2401:a340::/32 list=chnroutes
 add address=2401:a3a0::/32 list=chnroutes
@@ -9184,7 +9189,7 @@ add address=2407:fc80::/32 list=chnroutes
 add address=2407:fd80::/32 list=chnroutes
 add address=2408:4000::/22 list=chnroutes
 add address=2408:6000::/24 list=chnroutes
-add address=2408:8000::/20 list=chnroutes
+add address=2408:8000::/17 list=chnroutes
 add address=2409:1000::/20 list=chnroutes
 add address=2409:2000::/21 list=chnroutes
 add address=2409:6000::/20 list=chnroutes
